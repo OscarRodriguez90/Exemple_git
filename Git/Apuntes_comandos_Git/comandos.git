@@ -1,0 +1,85 @@
+//Apuntes de comandos de git
+
+// Inicializar un repositorio Git en la carpeta actual
+git init
+// Crea un nuevo repositorio Git vacío en el directorio actual
+
+// Clonar un repositorio remoto
+git clone <url-del-repositorio>
+// Descarga una copia del repositorio remoto en tu máquina local
+
+// Ver el estado de los archivos
+git status
+// Muestra los archivos modificados, añadidos o eliminados y el estado del repositorio
+
+// Añadir archivos al área de preparación (staging)
+git add <archivo>
+// Añade un archivo específico al área de preparación
+
+git add .
+// Añade todos los archivos modificados al área de preparación
+
+// Confirmar los cambios (commit)
+git commit -m "Mensaje del commit"
+// Guarda los cambios añadidos con un mensaje descriptivo
+
+// Ver el historial de commits
+git log
+// Muestra el historial de commits del repositorio
+
+// Ver los cambios realizados en los archivos
+git diff
+// Muestra las diferencias entre archivos modificados y la última versión confirmada
+
+// Subir cambios al repositorio remoto
+git push
+// Envía los commits locales al repositorio remoto
+
+// Descargar cambios del repositorio remoto
+git pull
+// Descarga y fusiona los cambios del repositorio remoto al local
+
+// Crear una nueva rama
+git branch <nombre-rama>
+// Crea una nueva rama
+
+// Cambiar de rama
+git checkout <nombre-rama>
+// Cambia a la rama especificada
+
+// Crear y cambiar a una nueva rama
+git checkout -b <nombre-rama>
+// Crea y cambia a la nueva rama en un solo paso
+
+// Fusionar una rama con la rama actual
+git merge <nombre-rama>
+// Fusiona la rama especificada con la rama actual
+
+// Eliminar una rama local
+git branch -d <nombre-rama>
+// Elimina la rama local especificada
+
+// Ver las ramas existentes
+git branch
+// Lista todas las ramas locales
+
+// Ver los repositorios remotos configurados
+git remote -v
+// Muestra las URLs de los repositorios remotos configurados
+
+// Cambiar el mensaje del último commit
+git commit --amend -m "Nuevo mensaje"
+// Modifica el mensaje del último commit
+
+// Deshacer cambios en el área de preparación
+git reset <archivo>
+// Quita el archivo del área de preparación, pero mantiene los cambios en el archivo
+
+// Deshacer todos los cambios locales (¡Cuidado!)
+git reset --hard
+// Elimina todos los cambios locales no confirmados
+
+// Ver ayuda de un comando
+git help <comando>
+// Muestra la ayuda y opciones del comando especificado
+
